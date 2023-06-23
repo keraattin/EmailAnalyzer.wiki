@@ -1,0 +1,13 @@
+With the **[EmailAnalyzer](https://github.com/keraattin/EmailAnalyzer)** you can generate a **Html** report from your **eml** file.
+
+### In order to do that:
+#### Paramater
+You must use `-o` parameter to specify the output file. 
+
+#### Run
+`python3 email-analyzer.py -f your-eml-file.eml -o report.html`
+You may use different names.
+
+##### Note:
+You don't need to create your **html** file before. **[EmailAnalyzer](https://github.com/keraattin/EmailAnalyzer)** will do it for you.
+

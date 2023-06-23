@@ -1,7 +1,7 @@
-With the **[EmailAnalyzer](https://github.com/keraattin/EmailAnalyzer)** you can generate a **Html** report from your **eml** file.
+With the **[EmailAnalyzer](https://github.com/keraattin/EmailAnalyzer)** you can generate an **Html** report from your **eml** file.
 
 ### In order to do that:
-#### Paramater
+#### Parameter
 You must use `-o` parameter to specify the output file. 
 
 #### Run

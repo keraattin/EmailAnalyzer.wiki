@@ -11,4 +11,4 @@ You may use different names.
 ##### Note:
 You don't need to create your **JSON** file before. **[EmailAnalyzer](https://github.com/keraattin/EmailAnalyzer)** will do it for you.
 
-![image](https://github.com/keraattin/EmailAnalyzer/assets/6709252/b449246e-881c-4d2d-822b-71c4d4a21ca1)
+![image](https://github.com/keraattin/EmailAnalyzer/assets/6709252/8eff1863-51b0-43fb-b1e9-50a843346b94)

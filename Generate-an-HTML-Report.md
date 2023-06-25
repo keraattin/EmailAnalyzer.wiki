@@ -7,9 +7,9 @@ You must use `-o` parameter to specify the output file.
 ### Run
 `python3 email-analyzer.py -f your-eml-file.eml -o report.html`
 
-You may use different names.
+You may use different names for the output file.
 
-![image](https://github.com/keraattin/EmailAnalyzer/assets/6709252/69e09bbd-297a-4c6d-9aa9-5cd96ec5962b)
+![image](https://github.com/keraattin/EmailAnalyzer/assets/6709252/bda9b66b-4cb0-4f5c-9704-e25b54a4b0d2)
 
 #### Note:
 You don't need to create your **html** file before. **[EmailAnalyzer](https://github.com/keraattin/EmailAnalyzer)** will do it for you.

@@ -6,7 +6,8 @@ You must use `-o` parameter to specify the output file.
 
 ### Run
 `python3 email-analyzer.py -f your-eml-file.eml -o report.json`
-You may use different names.
+
+You may use different names for the output file.
 
 ![image](https://github.com/keraattin/EmailAnalyzer/assets/6709252/a22f39a0-4022-4219-bb7b-e488b8f17e69)
 
